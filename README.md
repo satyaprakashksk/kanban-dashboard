@@ -71,3 +71,5 @@ export default defineConfig([
   },
 ])
 ```
+
+Automated CI/CD deployment using Jenkins, Docker and AWS EC2.
